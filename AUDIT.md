@@ -59,4 +59,4 @@ Pengujian pada perangkat Android/iOS fisik, Safari iOS, variasi font rendering p
 
 ## Status GitHub
 
-Branch kerja: `feature/dark-editorial-portfolio`. PR #1 tetap terbuka. Tidak ada merge ke `main`. Dokumentasi ini disinkronkan dalam commit `4b2d060fae45ba4e6f925a46e9dc3585958e4608`.
+Branch kerja: `feature/dark-editorial-portfolio`. PR #1 tetap terbuka. Tidak ada merge ke `main`. AUDIT.md mencatat commit kode yang diaudit; perubahan dokumentasi tidak mengubah kode aplikasi.
