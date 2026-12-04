@@ -1,36 +1,22 @@
-# Audit awal — Hasan HuZn Portfolio
 
-**Tanggal:** 4 Desember 2026  
-**Branch audit/kerja:** `feature/dark-editorial-portfolio`
+## Catatan revisi PR #1
 
-## Kondisi awal
+Revisi dilakukan pada branch `feature/dark-editorial-portfolio` tanpa mengubah atau merge ke `main`.
 
-- Repository publik `hasanhuzn-oss/hasan-huzn-portfolio` dapat diakses.
-- Branch default: `main`.
-- Isi repository sebelum perubahan: hanya `README.md` dan metadata Git.
-- Tidak ada struktur HTML/CSS/JavaScript, assets, test runner, atau build dependency.
-- GitHub Pages aktif dan berstatus `built` pada URL `https://hasanhuzn-oss.github.io/hasan-huzn-portfolio/`.
-- GitHub Pages masih menggunakan mode legacy dari branch `main` dan root `/`.
-- Workflow `pages-build-deployment` tersedia sebagai workflow sistem GitHub Pages.
-- Branch `main` belum dilindungi menurut API GitHub.
+- Alamat email yang belum diverifikasi dihapus dari halaman dan tidak ada tautan `mailto` palsu.
+- Kontak kini menampilkan placeholder: **Alamat email akan ditambahkan**.
+- `styles.css` diformat ulang menjadi multi-line, dikelompokkan berdasarkan komponen, dan memiliki bagian responsif/mobile yang terpisah.
+- Label navigasi, metadata, status, pengalaman, eksplorasi, dan footer dirapikan ke Bahasa Indonesia profesional. Istilah teknis tetap dipertahankan bila relevan.
+- Entri pengalaman `Independent practice` diganti menjadi `Riwayat profesional belum tersedia` dengan status `Menunggu materi`.
+- Perlindungan `overflow-x`, target sentuh minimum 44px, dan aturan mobile untuk menu serta timeline ditambahkan tanpa mengubah arah desain.
 
-## Keputusan teknis
+### Pengujian revisi
 
-- Menggunakan HTML5, CSS3, dan vanilla JavaScript sesuai brief.
-- Tidak menambah dependency eksternal sehingga kompatibel dengan GitHub Pages legacy dan ringan di Android.
-- Menggunakan konten profesional yang bersifat jujur: data biografi, pengalaman, email, dan hasil proyek yang belum diberikan ditandai sebagai placeholder/status.
-- Semua pekerjaan dilakukan di branch terpisah; `main` tidak diubah langsung.
-
-## File implementasi
-
-- `index.html` — halaman portfolio semantik dengan SEO dasar, Open Graph, navigasi, dan lima area konten.
-- `styles.css` — sistem visual dark editorial responsif/mobile-first.
-- `script.js` — menu mobile, tahun footer otomatis, dan reveal animation yang menghormati reduced motion.
-- `AUDIT.md` — laporan audit dan keputusan implementasi.
-
-## Yang masih membutuhkan materi pemilik website
-
-- Email publik yang benar untuk mengganti placeholder.
-- CV/riwayat profesional, pendidikan, sertifikasi, dan proyek tervalidasi.
-- Foto profil, studi kasus, before/after, atau aset brand bila ingin ditambahkan.
-- Keputusan apakah branch perlu diajukan sebagai Pull Request setelah review visual.
+- `node --check script.js` berhasil.
+- `git diff --check` berhasil.
+- Pemeriksaan link internal dan target anchor berhasil.
+- Pemeriksaan HTML semantik berhasil: satu `h1`, landmark `nav`, `main`, dan `footer` tersedia.
+- Audit email berhasil: alamat lama dan `mailto` tidak ditemukan.
+- Pemeriksaan CSS multi-line, breakpoint mobile, overflow guard, dan target sentuh berhasil.
+- Static HTTP smoke test untuk HTML, CSS, dan JavaScript berhasil.
+- Pengujian browser interaktif tidak tersedia pada sandbox ini; perilaku menu mobile diverifikasi melalui pemeriksaan DOM/JavaScript dan CSS statis.
