@@ -4,7 +4,7 @@
 
 Perbaikan terbatas dilakukan hanya pada branch `feature/dark-editorial-portfolio`. `main` tidak diubah dan Pull Request #1 tidak di-merge.
 
-SHA commit perbaikan yang diuji dan dipush: `2da188571ad8beac620f7e20a07909201f40781a`.
+SHA commit perbaikan yang diuji dan dipush: `4b2d060fae45ba4e6f925a46e9dc3585958e4608`.
 
 Audit visual sebelumnya menguji commit `1785f87c71fec910534cab53b03398de3d6b807d`, yang saat itu sama dengan commit terbaru pada GitHub. File `index.html`, `styles.css`, dan `script.js` juga telah dicocokkan dengan blob GitHub pada commit tersebut.
 
@@ -59,4 +59,4 @@ Pengujian pada perangkat Android/iOS fisik, Safari iOS, variasi font rendering p
 
 ## Status GitHub
 
-Branch kerja: `feature/dark-editorial-portfolio`. PR #1 tetap terbuka. Tidak ada merge ke `main`. Dokumentasi ini disinkronkan dalam commit `2da188571ad8beac620f7e20a07909201f40781a`.
+Branch kerja: `feature/dark-editorial-portfolio`. PR #1 tetap terbuka. Tidak ada merge ke `main`. Dokumentasi ini disinkronkan dalam commit `4b2d060fae45ba4e6f925a46e9dc3585958e4608`.
