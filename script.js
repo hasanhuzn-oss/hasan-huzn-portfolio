@@ -33,6 +33,49 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
+const aboutSection = document.querySelector('#about');
+const languageButtons = document.querySelectorAll('[data-language-button]');
+const languageStatus = document.querySelector('#about-language-status');
+const englishAboutTitle = aboutSection?.querySelector(
+  '.section-title[data-about-language="en"]',
+);
+
+if (englishAboutTitle) englishAboutTitle.id = 'about-title-en';
+
+const setAboutLanguage = (language) => {
+  if (!aboutSection || !['id', 'en'].includes(language)) return;
+
+  aboutSection.querySelectorAll('[data-about-language]').forEach((content) => {
+    content.hidden = content.dataset.aboutLanguage !== language;
+  });
+
+  aboutSection.lang = language;
+  aboutSection.setAttribute(
+    'aria-labelledby',
+    language === 'en' ? 'about-title-en' : 'about-title',
+  );
+
+  languageButtons.forEach((button) => {
+    const isSelected = button.dataset.languageButton === language;
+    button.setAttribute('aria-pressed', String(isSelected));
+    button.classList.toggle('button-light', isSelected);
+  });
+
+  if (languageStatus) {
+    languageStatus.lang = language;
+    languageStatus.textContent = language === 'en' ? 'English' : 'Bahasa Indonesia';
+  }
+};
+
+languageButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    setAboutLanguage(button.dataset.languageButton);
+  });
+});
+
+// Keep Indonesian as the initial language, matching the server-rendered markup.
+setAboutLanguage('id');
+
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
