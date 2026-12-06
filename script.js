@@ -1,19 +1,36 @@
 const menuToggle = document.querySelector('.menu-toggle');
 const siteNav = document.querySelector('#site-nav');
+const menuIcon = menuToggle?.querySelector('span');
+
+const setMenuOpen = (isOpen) => {
+  if (!menuToggle || !siteNav) return;
+
+  siteNav.classList.toggle('is-open', isOpen);
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+  if (menuIcon) menuIcon.textContent = isOpen ? '×' : '＋';
+};
+
+const closeMenu = ({ restoreFocus = false } = {}) => {
+  if (!menuToggle || !siteNav) return;
+
+  setMenuOpen(false);
+  if (restoreFocus) menuToggle.focus();
+};
 
 menuToggle?.addEventListener('click', () => {
-  const isOpen = siteNav.classList.toggle('is-open');
-  menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.querySelector('span').textContent = isOpen ? '×' : '＋';
+  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+  setMenuOpen(!isOpen);
 });
 
 document.querySelectorAll('.site-nav a').forEach((link) => {
-  link.addEventListener('click', () => {
-    siteNav.classList.remove('is-open');
-    menuToggle?.setAttribute('aria-expanded', 'false');
-    const icon = menuToggle?.querySelector('span');
-    if (icon) icon.textContent = '＋';
-  });
+  link.addEventListener('click', () => closeMenu());
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && siteNav?.classList.contains('is-open')) {
+    event.preventDefault();
+    closeMenu({ restoreFocus: true });
+  }
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
