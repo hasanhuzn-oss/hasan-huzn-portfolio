@@ -1,1 +1,109 @@
-.fashion-archive{background:#111;color:var(--ink)}.fashion-gallery{display:grid;grid-template-columns:1.65fr .8fr;grid-template-rows:repeat(2,minmax(250px,28vw));gap:14px}.fashion-gallery-card{position:relative;overflow:hidden;min-width:0;background:#222}.fashion-gallery-card img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.95);transition:transform .7s ease}.fashion-gallery-card:hover img{transform:scale(1.04)}.fashion-gallery-primary{grid-row:1/3}.fashion-gallery-card:nth-child(2){margin-top:42px}.fashion-gallery-card:nth-child(3){margin-bottom:42px}.fashion-gallery-card::after{position:absolute;inset:0;background:linear-gradient(0deg,#000b,transparent 55%);content:'';pointer-events:none}.gallery-caption{position:absolute;z-index:1;right:20px;bottom:18px;left:20px;display:flex;justify-content:space-between;gap:14px;color:#eee9df;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.fashion-gallery .visual-note{opacity:.9}@media(max-width:700px){.fashion-gallery{display:grid;grid-template-columns:1fr;grid-template-rows:auto;gap:10px}.fashion-gallery-primary{grid-row:auto;height:430px}.fashion-gallery-card:nth-child(2),.fashion-gallery-card:nth-child(3){margin:0;height:280px}.gallery-caption{right:14px;bottom:14px;left:14px;font-size:8px}.fashion-gallery-card .visual-note{top:14px;left:14px;font-size:8px}}
+.fashion-archive {
+  background: #111;
+  color: var(--ink);
+}
+
+.fashion-gallery {
+  display: grid;
+  grid-template-columns: 1.65fr 0.8fr;
+  grid-template-rows: repeat(2, minmax(220px, 26vw));
+  gap: 12px;
+}
+
+.fashion-gallery-card {
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+  background: #222;
+}
+
+.fashion-gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(0.95);
+  transition: transform 0.7s ease;
+}
+
+.fashion-gallery-card:hover img {
+  transform: scale(1.03);
+}
+
+.fashion-gallery-primary {
+  grid-row: 1 / 3;
+}
+
+.fashion-gallery-card:nth-child(2) {
+  margin-top: 36px;
+}
+
+.fashion-gallery-card:nth-child(3) {
+  margin-bottom: 36px;
+}
+
+.fashion-gallery-card::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #000b, transparent 55%);
+  content: '';
+  pointer-events: none;
+}
+
+.gallery-caption {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 16px;
+  left: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #eee9df;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.fashion-gallery .visual-note {
+  opacity: 0.92;
+  max-width: calc(100% - 36px);
+  line-height: 1.35;
+}
+
+@media (max-width: 700px) {
+  .fashion-gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+  }
+
+  .fashion-gallery-primary {
+    grid-row: auto;
+    height: 400px;
+  }
+
+  .fashion-gallery-card:nth-child(2),
+  .fashion-gallery-card:nth-child(3) {
+    margin: 0;
+    height: 260px;
+  }
+
+  .gallery-caption {
+    right: 14px;
+    bottom: 12px;
+    left: 14px;
+    font-size: 10px;
+  }
+
+  .fashion-gallery-card .visual-note {
+    top: 12px;
+    left: 12px;
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fashion-gallery-card:hover img {
+    transform: none;
+  }
+}
