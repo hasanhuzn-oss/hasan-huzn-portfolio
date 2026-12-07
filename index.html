@@ -3,225 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio Hasan HuZn — pengembangan produk fashion, teknologi, AI, dan eksplorasi mandiri.">
-  <meta name="theme-color" content="#11110f">
-  <meta property="og:title" content="Hasan HuZn — Fashion, Teknologi & AI">
-  <meta property="og:description" content="Portofolio personal Hasan HuZn dalam pengembangan produk fashion, teknologi, AI, dan eksplorasi mandiri.">
+  <meta name="description" content="Portofolio HASAN HuZn — fashion product development, technology, AI, dan independent exploration.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="HASAN HuZn — Luxury Editorial Portfolio">
+  <meta property="og:description" content="Fashion product development, technology, AI, dan independent exploration oleh HASAN HuZn.">
   <meta property="og:type" content="website">
-  <title>Hasan HuZn — Fashion, Teknologi & AI</title>
+  <title>HASAN HuZn — Luxury Editorial Portfolio</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="fashion-portfolio.css">
   <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Kembali ke halaman utama"><span>H</span> Hasan HuZn</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span>＋</span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
-      <a href="#about">Tentang</a>
-      <a href="#work">Area kerja</a>
-      <a href="#experience">Pengalaman</a>
-      <a href="#exploration">Eksplorasi</a>
-      <a href="#contact">Kontak</a>
-    </nav>
-  </header>
+  <div class="page-shell">
+    <header class="masthead" id="top">
+      <a class="brand-mark" href="#top" aria-label="Kembali ke halaman utama">HASAN HuZn</a>
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <a href="#fashion-portfolio">01 Fashion</a>
+        <a href="#technology">02 Technology</a>
+        <a href="#experience">03 Experience</a>
+        <a href="#exploration">04 Journal</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span>＋</span></button>
+      <span class="header-index">Index ●</span>
+    </header>
 
-  <main id="main-content" tabindex="-1">
-    <section class="hero section-wrap" aria-labelledby="hero-title">
-      <p class="eyebrow reveal">Portofolio / 2026</p>
-      <div class="hero-grid">
-        <div>
-          <h1 id="hero-title" class="display reveal">Membangun bentuk,<br><em>merancang kemungkinan.</em></h1>
-          <p class="hero-copy reveal">Saya Hasan HuZn — mengeksplorasi hubungan antara ketelitian product development, sistem teknologi, dan kemungkinan baru bersama AI.</p>
-          <div class="hero-actions reveal">
-            <a class="button button-light" href="#work">Lihat area kerja <span>↗</span></a>
-            <a class="text-link" href="#contact">Lihat informasi kontak <span>→</span></a>
+    <main id="main-content" tabindex="-1">
+      <section class="editorial-hero" aria-labelledby="hero-title">
+        <div class="hero-media"><img src="assets/editorial/hero-editorial.webp" alt="Visual konseptual monochrome, bukan dokumentasi pekerjaan Hasan"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Personal portfolio / conceptual visual study</p>
+          <h1 id="hero-title" class="hero-title" data-language="id">Membangun <em>bentuk,</em><br>merancang kemungkinan.</h1>
+          <h1 class="hero-title" data-language="en" lang="en" hidden>Building <em>form,</em><br>designing possibility.</h1>
+          <p class="hero-deck" data-language="id">HASAN HuZn — fashion product development, systems thinking, technology, dan AI.</p>
+          <p class="hero-deck" data-language="en" lang="en" hidden>HASAN HuZn — fashion product development, systems thinking, technology, and AI.</p>
+          <a class="hero-cta" href="#fashion-portfolio">Enter the work <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta" aria-label="Keterangan visual">
+          <span>01 / 07</span><span>Dark editorial practice</span><span>Visual concept — not project documentation</span>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">Scroll ↓</div>
+      </section>
+
+      <section class="manifesto" id="about" aria-labelledby="about-title">
+        <div class="chapter-label">01 / Point of view</div>
+        <div class="manifesto-body">
+          <div class="language-switch" role="group" aria-label="Bahasa / Language">
+            <button class="language-button is-selected" type="button" data-language-button="id" aria-pressed="true">ID</button>
+            <button class="language-button" type="button" data-language-button="en" aria-pressed="false">EN</button>
+            <span id="language-status" aria-live="polite">Bahasa Indonesia</span>
+          </div>
+          <h2 id="about-title" class="manifesto-title" data-language="id">Quietly building.<br><em>Thoughtfully creating.</em></h2>
+          <h2 class="manifesto-title" data-language="en" lang="en" hidden>Across disciplines.<br><em>Guided by curiosity.</em></h2>
+          <div class="manifesto-copy" data-language="id">
+            <p>Saya lebih nyaman membiarkan proses, ketelitian, dan hasil karya berbicara.</p>
+            <p>Perjalanan saya berawal dari Fashion &amp; Product Development, lalu berkembang menuju Technology &amp; AI. Benang merahnya adalah rasa ingin tahu, perhatian pada detail, dan keinginan membuat sesuatu yang berguna.</p>
+            <p class="principle">Quietly Building.<br>Thoughtfully Creating.<br>Letting the Work Speak.</p>
+          </div>
+          <div class="manifesto-copy" data-language="en" lang="en" hidden>
+            <p>I am more comfortable letting process, precision, and the work speak.</p>
+            <p>My journey began in Fashion &amp; Product Development and grew toward Technology &amp; AI. The common thread is curiosity, attention to detail, and the desire to make something useful.</p>
+            <p class="principle">Quietly Building.<br>Thoughtfully Creating.<br>Letting the Work Speak.</p>
           </div>
         </div>
-        <aside class="hero-note reveal" aria-label="Ringkasan fokus">
-          <span class="note-index">01 — 03</span>
-          <p>Fokus saat ini</p>
-          <strong>Fashion<br>Teknologi<br>Eksplorasi mandiri</strong>
-        </aside>
-      </div>
-      <div class="scroll-cue" aria-hidden="true"><span></span> Gulir untuk menjelajah</div>
-    </section>
+      </section>
 
-    <section class="intro section-wrap" id="about" aria-labelledby="about-title">
-      <div class="section-label">
-        <span data-about-language="id">01 / Tentang</span>
-        <span data-about-language="en" lang="en" hidden>01 / About</span>
-      </div>
-      <div class="hero-actions language-switch" role="group" aria-label="Bahasa / Language">
-        <button class="button button-light" type="button" data-language-button="id" lang="id" aria-pressed="true">ID</button>
-        <button class="button" type="button" data-language-button="en" lang="en" aria-pressed="false">EN</button>
-        <span class="muted" id="about-language-status" aria-live="polite">Bahasa Indonesia</span>
-      </div>
-      <div class="intro-content">
-        <h2 id="about-title" class="section-title" data-about-language="id">Lintas disiplin.<br><em>Berbasis rasa ingin tahu.</em></h2>
-        <h2 class="section-title" data-about-language="en" lang="en" hidden>Across disciplines.<br><em>Guided by curiosity.</em></h2>
-        <div class="intro-body" data-about-language="id" lang="id">
-          <p>Saya adalah seorang introvert yang lebih nyaman mengekspresikan diri melalui pemikiran, proses, dan karya daripada banyak berbicara tentang diri sendiri.</p>
-          <p>Saya percaya bahwa sesuatu yang bermakna tidak selalu harus hadir dengan suara yang keras. Saya lebih tertarik membangun sesuatu secara perlahan, memperhatikan detail, menyelesaikan masalah, dan membiarkan hasil karya berbicara dengan sendirinya.</p>
-          <p>Perjalanan profesional saya berawal dari dunia Fashion &amp; Product Development, khususnya pattern making, grading, fitting, sample development, dan pemecahan masalah konstruksi produk. Pengalaman ini membentuk cara saya bekerja: teliti, terstruktur, dan berorientasi pada solusi.</p>
-          <p>Ketertarikan saya kemudian berkembang ke Technology &amp; AI. Saya mengeksplorasi bagaimana teknologi dapat membantu manusia bekerja lebih efektif, membangun sistem yang bermanfaat, dan mengubah ide menjadi sesuatu yang nyata.</p>
-          <p>Saat ini, saya terus mengembangkan diri melalui eksperimen AI, perancangan sistem digital, proyek mandiri, dan pembelajaran pemrograman, termasuk Rust.</p>
-          <p>Saya tidak harus menjadi yang paling terdengar. Saya lebih memilih membangun sesuatu yang memiliki alasan untuk ada, dikerjakan dengan sungguh-sungguh, dan memberikan nilai melalui hasilnya.</p>
-          <p><strong>Quietly Building. Thoughtfully Creating. Letting the Work Speak.</strong></p>
+      <section class="editorial-section fashion-archive" id="fashion-portfolio" aria-labelledby="fashion-title">
+        <div class="section-heading">
+          <div><div class="chapter-label">02 / Fashion archive</div><h2 id="fashion-title">Form, fit,<br><em>and intent.</em></h2></div>
+          <p class="section-note">Conceptual visual studies. Not project documentation. Materials and case studies will be added only after verification.</p>
         </div>
-        <div class="intro-body" data-about-language="en" lang="en" hidden>
-          <p>I am an introvert who feels more comfortable expressing myself through ideas, processes, and meaningful work than through talking about myself.</p>
-          <p>I believe meaningful things do not always need to be loud. I find greater purpose in building quietly, paying attention to details, solving problems, and allowing the work to speak for itself.</p>
-          <p>My professional journey began in Fashion &amp; Product Development, with a focus on pattern making, grading, fitting, sample development, and garment construction problem-solving. These experiences shaped the way I work: with precision, structure, and a solution-oriented mindset.</p>
-          <p>Over time, my curiosity expanded into Technology &amp; AI. I explore how technology can make work more effective, create useful systems, and turn ideas into tangible outcomes.</p>
-          <p>Today, I continue developing my capabilities through AI experiments, digital system design, independent projects, and programming studies, including Rust.</p>
-          <p>I do not need to be the loudest voice in the room. I would rather build something with purpose, give it thoughtful attention, and let its value speak through the result.</p>
-          <p><strong>Quietly Building. Thoughtfully Creating. Letting the Work Speak.</strong></p>
+        <div class="fashion-gallery">
+          <article class="fashion-gallery-card fashion-gallery-primary"><span class="visual-note">Conceptual visual / 01</span><img src="assets/editorial/material-study.webp" alt="Studi visual konseptual material dan pattern"><div class="gallery-caption"><span>Pattern Engineering</span><span>01 / 03</span></div></article>
+          <article class="fashion-gallery-card"><span class="visual-note">Conceptual visual / 02</span><img src="assets/editorial/hero-editorial.webp" alt="Studi visual konseptual product development"><div class="gallery-caption"><span>Product Development</span><span>02 / 03</span></div></article>
+          <article class="fashion-gallery-card"><span class="visual-note">Conceptual visual / 03</span><img src="assets/editorial/technology-study.webp" alt="Studi visual konseptual technical problem solving"><div class="gallery-caption"><span>Technical Problem Solving</span><span>03 / 03</span></div></article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="work section-wrap" id="work" aria-labelledby="work-title">
-      <div class="section-label">02 / Area pilihan</div>
-      <div class="section-heading">
-        <h2 id="work-title" class="section-title">Tiga cara<br><em>untuk bekerja.</em></h2>
-        <p>Setiap bidang memiliki cara pandang dan ritmenya sendiri. Benang merahnya: membuat sesuatu menjadi lebih jelas, lebih berguna, dan lebih siap diwujudkan.</p>
-      </div>
-      <div class="work-list">
-        <article class="work-card work-card-featured">
-          <div class="card-top"><span class="card-number">01</span><span class="status">Dalam pengembangan</span></div>
-          <div>
-            <h3>Fashion &amp;<br>Product Development</h3>
-            <p>Pattern making, grading, garment fitting, sample development, construction, production problem solving, dan technical documentation.</p>
-            <p class="muted">Studi kasus belum tersedia.</p>
-            <a class="arrow-link" href="#fashion-portfolio">Jelajahi Fashion Portfolio <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        <article class="work-card">
-          <div class="card-top"><span class="card-number">02</span><span class="status">Dalam pengembangan</span></div>
-          <div>
-            <h3>Technology<br>&amp; AI</h3>
-            <p>AEQUUS AI Workforce, agent development, workflow automation, digital product, software, Rust, dan system design.</p>
-            <p class="muted">Studi kasus belum tersedia.</p>
-          </div>
-        </article>
-        <article class="work-card">
-          <div class="card-top"><span class="card-number">03</span><span class="status">Pembelajaran berkelanjutan</span></div>
-          <div>
-            <h3>Independent<br>Exploration</h3>
-            <p>Learning journey, AI experiments, personal projects, technical research, creative exploration, dan ideas in progress.</p>
-            <p class="muted">Catatan eksplorasi belum tersedia.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="fashion-portfolio section-wrap" id="fashion-portfolio" aria-labelledby="fashion-portfolio-title">
-      <div class="section-label">Fashion Portfolio</div>
-      <div class="section-heading">
-        <h2 id="fashion-portfolio-title" class="section-title">Fashion<br><em>in focus.</em></h2>
-        <p>Area portfolio untuk eksplorasi visual fashion dan pengembangan produk.</p>
-      </div>
-      <div class="fashion-portfolio-grid">
-        <article class="fashion-portfolio-card">
-          <figure class="fashion-card-figure">
-            <div class="fashion-visual-placeholder" aria-hidden="true"><span>Visual / 01</span></div>
-            <img class="fashion-card-image" alt="Visual Pattern Engineering">
-            <figcaption>Visual sementara · gambar akan ditambahkan.</figcaption>
-          </figure>
-          <h3>Pattern Engineering</h3>
-        </article>
-        <article class="fashion-portfolio-card">
-          <figure class="fashion-card-figure">
-            <div class="fashion-visual-placeholder" aria-hidden="true"><span>Visual / 02</span></div>
-            <img class="fashion-card-image" alt="Visual Product Development">
-            <figcaption>Visual sementara · gambar akan ditambahkan.</figcaption>
-          </figure>
-          <h3>Product Development</h3>
-        </article>
-        <article class="fashion-portfolio-card">
-          <figure class="fashion-card-figure">
-            <div class="fashion-visual-placeholder" aria-hidden="true"><span>Visual / 03</span></div>
-            <img class="fashion-card-image" alt="Visual Technical Problem Solving">
-            <figcaption>Visual sementara · gambar akan ditambahkan.</figcaption>
-          </figure>
-          <h3>Technical Problem Solving</h3>
-        </article>
-      </div>
-    </section>
-
-    <section class="statement section-wrap" aria-label="Pernyataan pendekatan">
-      <p class="statement-mark">“</p>
-      <blockquote>Proses yang baik meninggalkan jejak: keputusan yang bisa dijelaskan, detail yang bisa dipelajari, dan hasil yang bisa dikembangkan.</blockquote>
-      <span class="statement-caption">— Prinsip kerja</span>
-    </section>
-
-    <section class="experience section-wrap" id="experience" aria-labelledby="experience-title">
-      <div class="section-label">03 / Pengalaman</div>
-      <div class="section-heading">
-        <h2 id="experience-title" class="section-title">Catatan<br><em>perjalanan.</em></h2>
-        <p>Ruang ini disiapkan untuk pengalaman profesional, kolaborasi, dan pencapaian yang telah diverifikasi.</p>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-year">MENUNGGU DATA</span>
-          <div>
-            <h3>Riwayat profesional belum tersedia</h3>
-            <p class="muted">Jabatan, organisasi, dan periode akan ditambahkan setelah materi resmi dari pemilik website diterima dan diverifikasi.</p>
-            <span class="status">Menunggu materi</span>
-          </div>
+      <section class="editorial-section technology-lab" id="technology" aria-labelledby="technology-title">
+        <div class="technology-intro"><div class="chapter-label">03 / Technology &amp; AI</div><h2 id="technology-title">Systems for<br><em>making ideas</em><br>tangible.</h2><p class="section-note">A digital showcase structure for verified projects, experiments, and systems in development.</p></div>
+        <div class="technology-grid">
+          <article class="technology-card technology-featured"><span class="tech-index">01 / Current study</span><img src="assets/editorial/technology-study.webp" alt="Studi visual konseptual system map"><h3>AEQUUS AI Workforce</h3><p>Agent development, workflow automation, dan systems thinking. Case study content to be documented.</p></article>
+          <article class="technology-card"><span class="tech-index">02 / In progress</span><h3>Workflow automation</h3><p>Status: material not yet published.</p></article>
+          <article class="technology-card"><span class="tech-index">03 / Learning</span><h3>Rust / systems</h3><p>Independent learning journal.</p></article>
         </div>
-        <div class="timeline-item">
-          <span class="timeline-year">BERIKUTNYA</span>
-          <div>
-            <h3>CV &amp; proyek pilihan</h3>
-            <p class="muted">Struktur CV PDF dan studi kasus akan tersedia di tahap berikutnya.</p>
-            <span class="status">Direncanakan</span>
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="journal section-wrap" id="exploration" aria-labelledby="journal-title">
-      <div class="section-label">04 / Eksplorasi</div>
-      <div class="journal-grid">
-        <div>
-          <h2 id="journal-title" class="section-title">Sedang<br><em>dipikirkan.</em></h2>
-          <p class="muted">Catatan pendek, eksperimen, dan pertanyaan yang belum selesai. Bukan jawaban final—melainkan cara untuk tetap bergerak.</p>
-        </div>
-        <div class="journal-note">
-          <span class="status">Pembelajaran</span>
-          <h3>Perjalanan belajar Rust</h3>
-          <p>Catatan perkembangan dan catatan teknis akan ditambahkan di sini.</p>
-          <p class="muted">Catatan publik belum tersedia.</p>
-        </div>
-      </div>
-    </section>
+      <section class="editorial-section experience-section" id="experience" aria-labelledby="experience-title">
+        <div><div class="chapter-label">04 / Experience</div><h2 id="experience-title">The work<br><em>behind the work.</em></h2><p class="section-note">Timeline structure ready for verified professional material.</p></div>
+        <div class="professional-timeline"><article class="timeline-row"><span class="timeline-status">Waiting for data</span><div><h3>Professional history not yet available</h3><p>Position, organization, and period will be added after official material is received and verified.</p></div></article><article class="timeline-row"><span class="timeline-status">Next chapter</span><div><h3>CV &amp; selected projects</h3><p>Planned. No unverified experience has been added.</p></div></article></div>
+      </section>
 
-    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
-      <div class="section-label">05 / Kontak</div>
-      <div class="contact-grid">
-        <div>
-          <h2 id="contact-title" class="display">Ada ide?<br><em>Mari bicara.</em></h2>
-          <p class="hero-copy">Informasi kanal kontak publik belum tersedia dan akan ditambahkan setelah diverifikasi oleh pemilik website.</p>
-        </div>
-        <div class="contact-detail">
-          <p class="muted">Email profesional</p>
-          <p class="contact-placeholder">Belum tersedia.</p>
-          <p class="muted">WhatsApp</p>
-          <p class="contact-placeholder">Belum tersedia.</p>
-          <p class="muted">Media sosial profesional</p>
-          <p class="contact-placeholder">Tautan akun belum tersedia.</p>
-        </div>
-      </div>
-    </section>
-  </main>
+      <section class="editorial-section journal-section" id="exploration" aria-labelledby="journal-title">
+        <div class="section-heading"><div><div class="chapter-label">05 / Independent exploration</div><h2 id="journal-title">A working<br><em>journal.</em></h2></div><p class="section-note">Fragments, experiments, and questions still in motion.</p></div>
+        <div class="journal-grid"><article class="journal-tile"><div class="chapter-label">Note / 01</div><h3>Rust / learning</h3><p>Public note not yet available.</p></article><article class="journal-tile journal-visual"><img src="assets/editorial/journal-study.webp" alt="Studi visual konseptual journal"><span class="visual-note">Conceptual visual / journal study</span></article><article class="journal-tile"><div class="chapter-label">Note / 02</div><h3>AI experiments</h3><p>In progress. Conceptual visual only.</p></article></div>
+      </section>
 
-  <footer class="site-footer section-wrap">
-    <span>© <span id="year">2026</span> Hasan HuZn</span>
-    <span>Dibangun dengan niat.</span>
-    <a href="#top">Kembali ke atas ↑</a>
-  </footer>
+      <section class="contact-closing" id="contact" aria-labelledby="contact-title">
+        <div class="contact-overlay"></div><div class="contact-main"><div class="chapter-label">06 / Contact</div><h2 id="contact-title">Ada ide?<br><em>Mari bicara.</em></h2></div><div class="contact-side"><p class="closing-principle">Quietly Building.<br>Thoughtfully Creating.<br>Letting the Work Speak.</p><div class="contact-detail"><p>Professional email / Belum tersedia.</p><p>WhatsApp / Belum tersedia.</p><p>Social / Belum tersedia.</p></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>© <span id="year">2026</span> HASAN HuZn</span><span>Luxury editorial × creative technologist</span><a href="#top">Kembali ke atas ↑</a></footer>
+  </div>
 </body>
 </html>

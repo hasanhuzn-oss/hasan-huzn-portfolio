@@ -10,14 +10,12 @@ const setMenuOpen = (isOpen) => {
 };
 
 const closeMenu = ({ restoreFocus = false } = {}) => {
-  if (!menuToggle || !siteNav) return;
   setMenuOpen(false);
-  if (restoreFocus) menuToggle.focus();
+  if (restoreFocus) menuToggle?.focus();
 };
 
 menuToggle?.addEventListener('click', () => {
-  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-  setMenuOpen(!isOpen);
+  setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
 });
 
 document.querySelectorAll('.site-nav a').forEach((link) => {
@@ -36,23 +34,19 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const aboutSection = document.querySelector('#about');
 const languageButtons = document.querySelectorAll('[data-language-button]');
-const languageStatus = document.querySelector('#about-language-status');
-const englishAboutTitle = aboutSection?.querySelector('.section-title[data-about-language="en"]');
-if (englishAboutTitle) englishAboutTitle.id = 'about-title-en';
+const languageStatus = document.querySelector('#language-status');
+const languageTitles = document.querySelectorAll('[data-language]');
 
-const setAboutLanguage = (language) => {
-  if (!aboutSection || !['id', 'en'].includes(language)) return;
-  aboutSection.querySelectorAll('[data-about-language]').forEach((content) => {
-    content.hidden = content.dataset.aboutLanguage !== language;
+const setLanguage = (language) => {
+  if (!['id', 'en'].includes(language)) return;
+  languageTitles.forEach((content) => {
+    content.hidden = content.dataset.language !== language;
   });
-  aboutSection.lang = language;
-  aboutSection.setAttribute('aria-labelledby', language === 'en' ? 'about-title-en' : 'about-title');
   languageButtons.forEach((button) => {
-    const isSelected = button.dataset.languageButton === language;
-    button.setAttribute('aria-pressed', String(isSelected));
-    button.classList.toggle('button-light', isSelected);
+    const selected = button.dataset.languageButton === language;
+    button.classList.toggle('is-selected', selected);
+    button.setAttribute('aria-pressed', String(selected));
   });
   if (languageStatus) {
     languageStatus.lang = language;
@@ -61,22 +55,21 @@ const setAboutLanguage = (language) => {
 };
 
 languageButtons.forEach((button) => {
-  button.addEventListener('click', () => setAboutLanguage(button.dataset.languageButton));
+  button.addEventListener('click', () => setLanguage(button.dataset.languageButton));
 });
-setAboutLanguage('id');
+setLanguage('id');
 
 const yearElement = document.querySelector('#year');
 if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reducedMotion && 'IntersectionObserver' in window) {
-  const revealObserver = new IntersectionObserver((entries, observer) => {
+  const observer = new IntersectionObserver((entries, instance) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('reveal');
-        observer.unobserve(entry.target);
-      }
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('reveal');
+      instance.unobserve(entry.target);
     });
   }, { threshold: 0.12 });
-  document.querySelectorAll('.section-title, .work-card, .fashion-portfolio-card, .timeline-item, .journal-note').forEach((element) => revealObserver.observe(element));
+  document.querySelectorAll('.manifesto-title, .fashion-gallery-card, .technology-card, .timeline-row, .journal-tile, .contact-main').forEach((element) => observer.observe(element));
 }
