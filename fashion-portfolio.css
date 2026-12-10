@@ -1,0 +1,29 @@
+.fashion-portfolio { border-top: 1px solid var(--line); padding-top: 26px; padding-bottom: 94px; }
+.fashion-portfolio .section-heading { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin: 42px 0 30px; }
+.fashion-portfolio .section-heading > p { max-width: 420px; margin: 0; color: var(--muted); font-size: .91rem; }
+.fashion-portfolio-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; background: var(--line); }
+.fashion-portfolio-card { min-width: 0; padding: 16px; background: var(--surface); transition: background 220ms ease; }
+.fashion-portfolio-card:hover { background: var(--surface-raised); }
+.fashion-card-figure { position: relative; aspect-ratio: 4 / 4.7; min-width: 0; margin: 0 0 20px; overflow: hidden; border: 1px solid var(--line-strong); background: #151719; }
+.fashion-visual-placeholder { position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden; background: #17191b; color: var(--muted); }
+.fashion-visual-placeholder::before, .fashion-visual-placeholder::after { position: absolute; content: ''; }
+.fashion-visual-placeholder::before { inset: 9% 13%; border: 1px solid rgb(226 227 223 / 28%); transform: rotate(17deg); }
+.fashion-visual-placeholder::after { inset: 18% 27%; border: 1px solid rgb(226 227 223 / 18%); transform: rotate(-29deg); }
+.fashion-portfolio-card:nth-child(2) .fashion-visual-placeholder { background: linear-gradient(145deg, #25282a, #0f1011 62%); }
+.fashion-portfolio-card:nth-child(2) .fashion-visual-placeholder::before { inset: 0 38%; border-width: 0 1px; transform: rotate(19deg); }
+.fashion-portfolio-card:nth-child(2) .fashion-visual-placeholder::after { inset: 12% 18%; border-width: 1px 0; transform: rotate(-19deg); }
+.fashion-portfolio-card:nth-child(3) .fashion-visual-placeholder { background: radial-gradient(circle at 70% 26%, #42474a, transparent 24%), #111315; }
+.fashion-portfolio-card:nth-child(3) .fashion-visual-placeholder::before { inset: 16%; border: 1px solid rgb(226 227 223 / 22%); border-radius: 50%; transform: scaleY(1.35); }
+.fashion-portfolio-card:nth-child(3) .fashion-visual-placeholder::after { inset: 5% 48%; border: 1px solid rgb(226 227 223 / 20%); transform: rotate(38deg); }
+.fashion-visual-placeholder span { position: relative; z-index: 1; padding: 7px 9px; border: 1px solid var(--line-strong); background: rgb(11 12 13 / 88%); color: var(--muted-bright); font-size: .59rem; letter-spacing: .15em; text-transform: uppercase; }
+.fashion-card-image:not([src]) { display: none; }
+.fashion-card-image[src] { position: absolute; z-index: 2; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.fashion-card-figure:has(.fashion-card-image[src]) .fashion-visual-placeholder { display: none; }
+.fashion-card-figure figcaption { position: absolute; z-index: 3; right: 8px; bottom: 8px; left: 8px; width: fit-content; max-width: calc(100% - 16px); padding: 5px 8px; border: 1px solid var(--line); background: rgb(11 12 13 / 88%); color: var(--muted); font-size: .64rem; line-height: 1.4; }
+.fashion-portfolio-card h3 { margin: 0; color: var(--muted-bright); font-size: clamp(1.35rem, 5vw, 1.8rem); font-weight: 400; letter-spacing: -.05em; line-height: 1.05; overflow-wrap: anywhere; }
+@media (min-width: 701px) {
+  .fashion-portfolio { padding-top: 32px; padding-bottom: 122px; }
+  .fashion-portfolio .section-heading { grid-template-columns: minmax(0, 1fr) minmax(260px, .65fr); align-items: end; gap: 50px; margin: 68px 0 44px; }
+  .fashion-portfolio-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fashion-portfolio-card { padding: 22px; }
+}
